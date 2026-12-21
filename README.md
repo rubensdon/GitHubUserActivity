@@ -2,6 +2,8 @@
 
 Aplicação de linha de comando em Java que consulta os eventos públicos recentes de um usuário do GitHub e exibe uma descrição das atividades encontradas.
 
+Este projeto é uma solução para o desafio [GitHub User Activity](https://roadmap.sh/projects/github-user-activity) do roadmap.sh.
+
 ## Requisitos
 
 - JDK 11 ou superior
